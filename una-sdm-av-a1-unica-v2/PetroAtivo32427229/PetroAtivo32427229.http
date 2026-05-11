@@ -1,0 +1,6 @@
+@PetroAtivo32427229_HostAddress = http://localhost:5289
+
+GET {{PetroAtivo32427229_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
